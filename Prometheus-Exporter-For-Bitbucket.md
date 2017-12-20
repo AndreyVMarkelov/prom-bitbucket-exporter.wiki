@@ -141,10 +141,10 @@ jvm_threads_deadlocked_monitor 0.0
 ```
 **Examples:**
 1. JVM Threads
-<center><img src="conf-prom-1.png"/></center>
+<center><img src="git-threads.png"/></center>
 
 2. Memory
-<center><img src="conf-prom-2.png"/></center>
+<center><img src="git-memory.png"/></center>
 
-3. Login Count
-<center><img src="conf-prom-3.png"/></center>
+3. Commits Count
+<center><img src="git-commits.png"/></center>
