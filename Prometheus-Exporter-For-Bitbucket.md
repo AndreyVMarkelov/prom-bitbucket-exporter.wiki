@@ -1,12 +1,12 @@
-The Bitbucket plugin _Prometheus Exporter For Bitbucket_ exposes Bitbucket JVM and application metrics for pull by [Prometheus](https://prometheus.io/).
+The Bitbucket plug-in _Prometheus Exporter For Bitbucket_ exposes Bitbucket JVM and application metrics for pull by [Prometheus](https://prometheus.io/).
 
-**Installation and upgrade:**
+### [Installation and upgrade:](#installation)
 
 Open Bitbucket's plug-in manager, and in the Find new add-ons section search for _Prometheus Exporter For Bitbucket_ and click Install. Alternatively, you can start from the Atlassian Marketplace page of [Prometheus Exporter For Bitbucket](https://marketplace.atlassian.com/plugins/ru.andreymarkelov.atlas.plugins.prom-bitbucket-exporter).
 
-**Usage:**
+### [Usage:](#usage)
 
-After plugin is successfully installed the following link can be used to expose metrics: _<baseurl>/plugins/servlet/prometheus/metrics_
+After plug-in is successfully installed the following link can be used to expose metrics: _<baseurl>/plugins/servlet/prometheus/metrics_
 
 The _prometheus.yml_ settings looks like:
 ```
@@ -32,7 +32,8 @@ then prometheus.yml settings should looks like:
       - targets: ['myhost:1990']
 ```
 
-**Metrics:**
+### [Metrics:](#metrics)
+
 ```
 # HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
 # TYPE process_cpu_seconds_total counter
@@ -139,7 +140,8 @@ jvm_threads_deadlocked 0.0
 # TYPE jvm_threads_deadlocked_monitor gauge
 jvm_threads_deadlocked_monitor 0.0
 ```
-**Examples:**
+### [Examples:](#examples)
+
 1. JVM Threads
 <center><img src="git-threads.png"/></center>
 
